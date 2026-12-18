@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+database/
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Generated database files (optional)
